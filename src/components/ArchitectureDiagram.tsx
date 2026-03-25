@@ -167,17 +167,23 @@ export default function ArchitectureDiagram() {
 
         <Arrow delay={0.7} />
 
-        {/* 5. Output Guardrails */}
-        <Block title="Output Guardrails" desc="Toxicity & Hallucination Checks" icon={Icons.Eye} color="amber" delay={0.8} />
-        <Arrow delay={0.9} />
-
-        {/* 6. Model Serving */}
-        <Block title="Model Serving & GPU" desc="vLLM, Triton, H100s, Quantization" icon={Icons.Server} color="indigo" delay={1.0}>
+        {/* 5. Model Serving */}
+        <Block title="Model Serving & GPU" desc="vLLM, Triton, H100s, Quantization" icon={Icons.Server} color="indigo" delay={0.8}>
           <div className="flex justify-center gap-2 mt-2">
             <MiniBlock title="Inference Engine" color="text-indigo-800 border-indigo-200" />
             <MiniBlock title="GPU Hardware" color="text-indigo-800 border-indigo-200" />
           </div>
         </Block>
+
+        <Arrow delay={0.9} />
+
+        {/* 6. Output Guardrails */}
+        <Block title="Output Guardrails" desc="Toxicity & Hallucination Checks" icon={Icons.Eye} color="amber" delay={1.0} />
+
+        <Arrow delay={1.1} />
+
+        {/* 7. Client (Return) */}
+        <Block title="Client Applications" desc="Response returned to user" icon={Icons.MonitorSmartphone} color="slate" delay={1.2} />
 
       </div>
     </div>
